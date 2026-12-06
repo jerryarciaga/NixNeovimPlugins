@@ -842,10 +842,10 @@
   */
   avante-nvim-yetone = buildVimPlugin {
     pname = "avante-nvim-yetone";
-    version = "2026-12-03";
+    version = "2026-12-06";
     src = fetchurl {
-      url = "https://github.com/yetone/avante.nvim/archive/c20875d8c2698de8c78d1857653e3c798e5c0d38.tar.gz";
-      sha256 = "1y0zahnxkaxzbf7jy0yvi4aa2dxw6367z4kdbx01shkrb69cysw3";
+      url = "https://github.com/yetone/avante.nvim/archive/aabb8ad973d643629c5d3653bc6a6d64210b1f5f.tar.gz";
+      sha256 = "17b7a2rnd8pmipwvk6ym8nzhgh4h7jgz3yldmqc1mdhsk94myy4i";
     };
     meta = with lib; {
       description = "Use your Neovim like using Cursor AI IDE!";
@@ -1250,10 +1250,10 @@
   */
   blink-cmp-saghen = buildVimPlugin {
     pname = "blink-cmp-saghen";
-    version = "2026-12-03";
+    version = "2026-12-04";
     src = fetchurl {
-      url = "https://github.com/saghen/blink.cmp/archive/01616693cc874c7a1e3fd5c79c06a62a174bfcf0.tar.gz";
-      sha256 = "1vaxyh5pl09m7qrnfky4iq14rs29hxbbv3pr4fxf6pcji15dc49y";
+      url = "https://github.com/saghen/blink.cmp/archive/548789e0c5c799405d78fca3c89b2f855c1e5d10.tar.gz";
+      sha256 = "1qj8zawq9viw4w67xk9c967fzmlzwbqkx4ksvj0iw8afhqbpljn9";
     };
     meta = with lib; {
       description = "Performant, batteries-included completion plugin for Neovim ";
@@ -1471,10 +1471,10 @@
   */
   blink-ripgrep-nvim-mikavilpas = buildVimPlugin {
     pname = "blink-ripgrep-nvim-mikavilpas";
-    version = "2026-11-30";
+    version = "2026-12-05";
     src = fetchurl {
-      url = "https://github.com/mikavilpas/blink-ripgrep.nvim/archive/ca16e33062d49bf68715453f7b87ffa9d01b2581.tar.gz";
-      sha256 = "00yynxibmh4cpib9chhcn99li0lvrzqg11g8xaary03iyy7q2lrg";
+      url = "https://github.com/mikavilpas/blink-ripgrep.nvim/archive/5e8d20825f582f0c790ed30aa4689447c813b903.tar.gz";
+      sha256 = "1sdrcl0xm6s2bi6bf15xw01vcq2d9kgb6r6m1vh2775p83mp13h8";
     };
     meta = with lib; {
       description = "Ripgrep/gitgrep source for the blink.cmp Neovim completion plugin";
@@ -2147,13 +2147,13 @@
   };
 
   /*
-  Generated from: github/kremovtort/caskey.nvim/caskey-nvim
+  Generated from: github/Nexmean/caskey.nvim/caskey-nvim
   */
-  caskey-nvim-kremovtort = buildVimPlugin {
-    pname = "caskey-nvim-kremovtort";
+  caskey-nvim-Nexmean = buildVimPlugin {
+    pname = "caskey-nvim-Nexmean";
     version = "2023-01-06";
     src = fetchurl {
-      url = "https://github.com/kremovtort/caskey.nvim/archive/86fa340f3deb8d67fe596611e717a2859c322964.tar.gz";
+      url = "https://github.com/Nexmean/caskey.nvim/archive/86fa340f3deb8d67fe596611e717a2859c322964.tar.gz";
       sha256 = "1v2f0sv728j2adjfppi9qmr2pxkka1px5pbkr7j8807aygp3avam";
     };
     meta = with lib; {
@@ -2164,13 +2164,13 @@
   };
 
   /*
-  Generated from: github/Nexmean/caskey.nvim/caskey-nvim
+  Generated from: github/kremovtort/caskey.nvim/caskey-nvim
   */
-  caskey-nvim-Nexmean = buildVimPlugin {
-    pname = "caskey-nvim-Nexmean";
+  caskey-nvim-kremovtort = buildVimPlugin {
+    pname = "caskey-nvim-kremovtort";
     version = "2023-01-06";
     src = fetchurl {
-      url = "https://github.com/Nexmean/caskey.nvim/archive/86fa340f3deb8d67fe596611e717a2859c322964.tar.gz";
+      url = "https://github.com/kremovtort/caskey.nvim/archive/86fa340f3deb8d67fe596611e717a2859c322964.tar.gz";
       sha256 = "1v2f0sv728j2adjfppi9qmr2pxkka1px5pbkr7j8807aygp3avam";
     };
     meta = with lib; {
@@ -2304,13 +2304,13 @@
   */
   chat-nvim-wsdjeg = buildVimPlugin {
     pname = "chat-nvim-wsdjeg";
-    version = "2026-11-29";
+    version = "2026-12-05";
     src = fetchurl {
-      url = "https://github.com/wsdjeg/chat.nvim/archive/bb0206b2d216aca880b4705c8ad21bac2c28444c.tar.gz";
-      sha256 = "082izhfybbbfy9qibqhn6dfm7il6gw8py67w59ci9h8i639gv9n6";
+      url = "https://github.com/wsdjeg/chat.nvim/archive/457c32a5254b86be523db21ad89b584f97c1e1fc.tar.gz";
+      sha256 = "12b2w80691jrimqvmzyhma8aw0w5wb595cabc4kj7b5bjxa1b8rp";
     };
     meta = with lib; {
-      description = "A lightweight Lua chat plugin for Neovim with AI integration.";
+      description = "Your Personal AI Agent, Native to Neovim.";
       homepage = "https://github.com/wsdjeg/chat.nvim";
       license = with licenses; [gpl3Only];
     };
@@ -2385,13 +2385,13 @@
   };
 
   /*
-  Generated from: github/indium114/cheaty.nvim/cheaty-nvim
+  Generated from: github/stikypiston/cheaty.nvim/cheaty-nvim
   */
-  cheaty-nvim-indium114 = buildVimPlugin {
-    pname = "cheaty-nvim-indium114";
+  cheaty-nvim-stikypiston = buildVimPlugin {
+    pname = "cheaty-nvim-stikypiston";
     version = "2026-03-27";
     src = fetchurl {
-      url = "https://github.com/indium114/cheaty.nvim/archive/8afb781023f964cf568fce1476218040e5fd689a.tar.gz";
+      url = "https://github.com/stikypiston/cheaty.nvim/archive/8afb781023f964cf568fce1476218040e5fd689a.tar.gz";
       sha256 = "1gdrnz8j803vbfdl8gv4xci64249fz17pl3v96l5lcwvz5azj641";
     };
     meta = with lib; {
@@ -2402,13 +2402,13 @@
   };
 
   /*
-  Generated from: github/stikypiston/cheaty.nvim/cheaty-nvim
+  Generated from: github/indium114/cheaty.nvim/cheaty-nvim
   */
-  cheaty-nvim-stikypiston = buildVimPlugin {
-    pname = "cheaty-nvim-stikypiston";
+  cheaty-nvim-indium114 = buildVimPlugin {
+    pname = "cheaty-nvim-indium114";
     version = "2026-03-27";
     src = fetchurl {
-      url = "https://github.com/stikypiston/cheaty.nvim/archive/8afb781023f964cf568fce1476218040e5fd689a.tar.gz";
+      url = "https://github.com/indium114/cheaty.nvim/archive/8afb781023f964cf568fce1476218040e5fd689a.tar.gz";
       sha256 = "1gdrnz8j803vbfdl8gv4xci64249fz17pl3v96l5lcwvz5azj641";
     };
     meta = with lib; {
@@ -2521,13 +2521,13 @@
   };
 
   /*
-  Generated from: github/dchinmay2/clangd_extensions.nvim/clangd-extensions-nvim
+  Generated from: github/p00f/clangd_extensions.nvim/clangd-extensions-nvim
   */
-  clangd-extensions-nvim-dchinmay2 = buildVimPlugin {
-    pname = "clangd-extensions-nvim-dchinmay2";
+  clangd-extensions-nvim-p00f = buildVimPlugin {
+    pname = "clangd-extensions-nvim-p00f";
     version = "2026-04-13";
     src = fetchurl {
-      url = "https://github.com/dchinmay2/clangd_extensions.nvim/archive/78c2ecd659d54972be17aa6ba2deac3c53223b80.tar.gz";
+      url = "https://github.com/p00f/clangd_extensions.nvim/archive/78c2ecd659d54972be17aa6ba2deac3c53223b80.tar.gz";
       sha256 = "04rcx4pxk4nwdamkr5vhylddzbymw060jmnw1rss86dsgzlbw8k5";
     };
     meta = with lib; {
@@ -2538,13 +2538,13 @@
   };
 
   /*
-  Generated from: github/p00f/clangd_extensions.nvim/clangd-extensions-nvim
+  Generated from: github/dchinmay2/clangd_extensions.nvim/clangd-extensions-nvim
   */
-  clangd-extensions-nvim-p00f = buildVimPlugin {
-    pname = "clangd-extensions-nvim-p00f";
+  clangd-extensions-nvim-dchinmay2 = buildVimPlugin {
+    pname = "clangd-extensions-nvim-dchinmay2";
     version = "2026-04-13";
     src = fetchurl {
-      url = "https://github.com/p00f/clangd_extensions.nvim/archive/78c2ecd659d54972be17aa6ba2deac3c53223b80.tar.gz";
+      url = "https://github.com/dchinmay2/clangd_extensions.nvim/archive/78c2ecd659d54972be17aa6ba2deac3c53223b80.tar.gz";
       sha256 = "04rcx4pxk4nwdamkr5vhylddzbymw060jmnw1rss86dsgzlbw8k5";
     };
     meta = with lib; {
@@ -3664,10 +3664,10 @@
   */
   codecompanion-nvim-olimorris = buildVimPlugin {
     pname = "codecompanion-nvim-olimorris";
-    version = "2026-12-04";
+    version = "2026-12-06";
     src = fetchurl {
-      url = "https://github.com/olimorris/codecompanion.nvim/archive/4280952b68a00f213c19f1783dd5e215d27f0dbb.tar.gz";
-      sha256 = "10hd267c16xs3bk5sir8bwvzgpq2bygx3dv740djwnz40bx5l249";
+      url = "https://github.com/olimorris/codecompanion.nvim/archive/fa45923110df2424132e3a9b5708361a5d1bb5af.tar.gz";
+      sha256 = "0iyzgjn5m46dysikn8k0xrj9nhfi1lq6l7aj86gw449wri48mprw";
     };
     meta = with lib; {
       description = "✨ AI Coding, Vim Style";
@@ -3766,10 +3766,10 @@
   */
   codesettings-nvim-mrjones2014 = buildVimPlugin {
     pname = "codesettings-nvim-mrjones2014";
-    version = "2026-12-02";
+    version = "2026-12-05";
     src = fetchurl {
-      url = "https://github.com/mrjones2014/codesettings.nvim/archive/232b5207f19c80c24fda485ea7e4c7eba093029e.tar.gz";
-      sha256 = "14mxfi0aks3cpsh5y145in0fqwwhmb7h93ncqklxfsziakq0fhiz";
+      url = "https://github.com/mrjones2014/codesettings.nvim/archive/6ec2417202187239aae7396eb5c3c5dbcf4a6e76.tar.gz";
+      sha256 = "1ldcy7hr4h0ywbk5k0v31ia8pfqd4h8pa08ywphjqs9gdphx7pkr";
     };
     meta = with lib; {
       description = "⚙️ Load project-local settings (like .vscode/settings.json) into Neovim 0.11+ native LSP settings easily.";
@@ -3868,10 +3868,10 @@
   */
   color-my-ascii-nvim-StefanBartl = buildVimPlugin {
     pname = "color-my-ascii-nvim-StefanBartl";
-    version = "2026-12-03";
+    version = "2026-12-06";
     src = fetchurl {
-      url = "https://github.com/StefanBartl/color_my_ascii.nvim/archive/ae0289dbdbb1a127e7efaf7a3ca21b2256f90363.tar.gz";
-      sha256 = "1ac9d5aa7833i74vcg79bhm2kjkf3xmgn49qwzvngnjl3alqarw9";
+      url = "https://github.com/StefanBartl/color_my_ascii.nvim/archive/739799882175f643ebcbfb3f776092fea93548b4.tar.gz";
+      sha256 = "0ybl39p8198bckglljcx3g5ppcqcc8c6pgyv4xb6z98m78lm25vq";
     };
     meta = with lib; {
       description = "A Neovim plugin for colorful highlighting of ASCII art in Markdown code blocks with automatic language detection, custom highlights, and predefined color schemes.";
@@ -4395,10 +4395,10 @@
   */
   convert-nvim-cjodo = buildVimPlugin {
     pname = "convert-nvim-cjodo";
-    version = "2026-01-16";
+    version = "2026-12-06";
     src = fetchurl {
-      url = "https://github.com/cjodo/convert.nvim/archive/8bc7b7e522d5d8b4c720330e31c796f220e99c0d.tar.gz";
-      sha256 = "0jjb2i1j44rhygjgn1lyr4zghqy24hqvw52d4rvcc9a35a9rzl5d";
+      url = "https://github.com/cjodo/convert.nvim/archive/dbeb5ae6977a5132dd8678230c76f16d4ffc8ef1.tar.gz";
+      sha256 = "1zlpw1xc4i55nzlhaxv2xv98d187ix5b2dkbjhwzfgpmv6ssx8wn";
     };
     meta = with lib; {
       description = "A Neovim plugin to help with css unit, and number conversions.";
@@ -4480,10 +4480,10 @@
   */
   copilot-lua-zbirenbaum = buildVimPlugin {
     pname = "copilot-lua-zbirenbaum";
-    version = "2026-12-03";
+    version = "2026-12-05";
     src = fetchurl {
-      url = "https://github.com/zbirenbaum/copilot.lua/archive/3ff6dea04cb514b4031430c5c7c9ab17c6f89e17.tar.gz";
-      sha256 = "1j9si3i8gjxlkwb8njwaw7yi1ayfd4imypngii3qzn6dz3xj6csm";
+      url = "https://github.com/zbirenbaum/copilot.lua/archive/6b47f917629df67daaf8219248f93df942a5657c.tar.gz";
+      sha256 = "18gzsyrnhrmbwbv56lw13pdhacgm5l28x16zcdxks405hxffc3pz";
     };
     meta = with lib; {
       description = "Fully featured & enhanced replacement for copilot.vim complete with API for interacting with Github Copilot";
@@ -4548,10 +4548,10 @@
   */
   copy-with-context-nvim-zhisme = buildVimPlugin {
     pname = "copy-with-context-nvim-zhisme";
-    version = "2026-12-03";
+    version = "2026-12-04";
     src = fetchurl {
-      url = "https://github.com/zhisme/copy_with_context.nvim/archive/20051fe5315ad7fb78dd36c0c34d34d4281b210e.tar.gz";
-      sha256 = "0nyd0cqlrikxdrpk04damvkimn31pw13ag4v09qqgk2v75cad3s1";
+      url = "https://github.com/zhisme/copy_with_context.nvim/archive/da9fb57bc5115f07a3c10fa00153469a71c15263.tar.gz";
+      sha256 = "0mcb96v6mkrqgw9nn2nhqhwl5ill44a6zvqw9zh4q1wqn77pkirq";
     };
     meta = with lib; {
       description = "Copy lines with file path, line number, and repository URL metadata. Perfect for sharing code snippets with context.";
@@ -4582,10 +4582,10 @@
   */
   coq-nvim-ms-jpq = buildVimPlugin {
     pname = "coq-nvim-ms-jpq";
-    version = "2026-11-19";
+    version = "2026-12-06";
     src = fetchurl {
-      url = "https://github.com/ms-jpq/coq_nvim/archive/595543d937d9efdf3268884d5390726e9f17dd32.tar.gz";
-      sha256 = "10zhwj2sn92rnm69c706vrhd7rzbz0ibwwrd6hds4l57pwh66cpi";
+      url = "https://github.com/ms-jpq/coq_nvim/archive/85f3522c7923eadbaba6ac33b5b8a5b8687777d9.tar.gz";
+      sha256 = "0lcpph47sc466g192zi2i88zz9k4x34kjrcgvm7b1dsax7s3gvsb";
     };
     meta = with lib; {
       description = "Fast as FUCK nvim completion. SQLite, concurrent scheduler, hundreds of hours of optimization.";
@@ -4680,13 +4680,13 @@
   };
 
   /*
-  Generated from: github/p00f/cphelper.nvim/cphelper-nvim
+  Generated from: github/dchinmay2/cphelper.nvim/cphelper-nvim
   */
-  cphelper-nvim-p00f = buildVimPlugin {
-    pname = "cphelper-nvim-p00f";
+  cphelper-nvim-dchinmay2 = buildVimPlugin {
+    pname = "cphelper-nvim-dchinmay2";
     version = "2026-04-06";
     src = fetchurl {
-      url = "https://github.com/p00f/cphelper.nvim/archive/b5574fd8adc738bb325247329fc0f164d4d0f808.tar.gz";
+      url = "https://github.com/dchinmay2/cphelper.nvim/archive/b5574fd8adc738bb325247329fc0f164d4d0f808.tar.gz";
       sha256 = "0vb42w73qy7c5d391f2r4z627m78sx80j0765fbab4ksvjz1nsvl";
     };
     meta = with lib; {
@@ -4697,13 +4697,13 @@
   };
 
   /*
-  Generated from: github/dchinmay2/cphelper.nvim/cphelper-nvim
+  Generated from: github/p00f/cphelper.nvim/cphelper-nvim
   */
-  cphelper-nvim-dchinmay2 = buildVimPlugin {
-    pname = "cphelper-nvim-dchinmay2";
+  cphelper-nvim-p00f = buildVimPlugin {
+    pname = "cphelper-nvim-p00f";
     version = "2026-04-06";
     src = fetchurl {
-      url = "https://github.com/dchinmay2/cphelper.nvim/archive/b5574fd8adc738bb325247329fc0f164d4d0f808.tar.gz";
+      url = "https://github.com/p00f/cphelper.nvim/archive/b5574fd8adc738bb325247329fc0f164d4d0f808.tar.gz";
       sha256 = "0vb42w73qy7c5d391f2r4z627m78sx80j0765fbab4ksvjz1nsvl";
     };
     meta = with lib; {
@@ -4871,10 +4871,10 @@
   */
   csvview-nvim-hat0uma = buildVimPlugin {
     pname = "csvview-nvim-hat0uma";
-    version = "2026-10-04";
+    version = "2026-12-05";
     src = fetchurl {
-      url = "https://github.com/hat0uma/csvview.nvim/archive/f190de76d2eca0380ddcb2425cd582d740699b55.tar.gz";
-      sha256 = "16m2r7ibqxk68biim76x8f6x590gl42bncdwykl6q3g8b2cgh7sp";
+      url = "https://github.com/hat0uma/csvview.nvim/archive/8248a6021b781fc9c98ed26cbca9996449d07fef.tar.gz";
+      sha256 = "1d4yl0hkanmgav5n63lbxy50afa7d1d7dwjvph4yj8wb51l8nla7";
     };
     meta = with lib; {
       description = "A Neovim plugin for CSV file editing.";
@@ -5483,10 +5483,10 @@
   */
   diffs-nvim-barrettruth = buildVimPlugin {
     pname = "diffs-nvim-barrettruth";
-    version = "2026-12-02";
+    version = "2026-12-05";
     src = fetchurl {
-      url = "https://github.com/barrettruth/diffs.nvim/archive/bd293c5bfb64dd8990e13e1bd0093fcfb4192647.tar.gz";
-      sha256 = "1biw2vks0xyrq3y8385fk8xzxirl3wf73j6ivg9942bybl1xfiqn";
+      url = "https://github.com/barrettruth/diffs.nvim/archive/b3d8d8ca16d85730469fb88720396ba62fa53ebd.tar.gz";
+      sha256 = "1rh2mijwirgq4ygypdi7vb0jh8vzyb0yms7003k6wxvj7pfbysqw";
     };
     meta = with lib; {
       description = "treesitter syntax highlighting for diffs";
@@ -6006,13 +6006,13 @@
   };
 
   /*
-  Generated from: github/philosofonusus/ecolog.nvim/ecolog-nvim
+  Generated from: github/ph1losof/ecolog.nvim/ecolog-nvim
   */
-  ecolog-nvim-philosofonusus = buildVimPlugin {
-    pname = "ecolog-nvim-philosofonusus";
+  ecolog-nvim-ph1losof = buildVimPlugin {
+    pname = "ecolog-nvim-ph1losof";
     version = "2026-02-02";
     src = fetchurl {
-      url = "https://github.com/philosofonusus/ecolog.nvim/archive/558ddee4d7151af6a37cd40c517243b63ba493ce.tar.gz";
+      url = "https://github.com/ph1losof/ecolog.nvim/archive/558ddee4d7151af6a37cd40c517243b63ba493ce.tar.gz";
       sha256 = "1lix08fs8q2sx0c9lpgidxxqvzkvr7cp9qh7r4idl87xcqrnj92l";
     };
     meta = with lib; {
@@ -6023,13 +6023,13 @@
   };
 
   /*
-  Generated from: github/ph1losof/ecolog.nvim/ecolog-nvim
+  Generated from: github/philosofonusus/ecolog.nvim/ecolog-nvim
   */
-  ecolog-nvim-ph1losof = buildVimPlugin {
-    pname = "ecolog-nvim-ph1losof";
+  ecolog-nvim-philosofonusus = buildVimPlugin {
+    pname = "ecolog-nvim-philosofonusus";
     version = "2026-02-02";
     src = fetchurl {
-      url = "https://github.com/ph1losof/ecolog.nvim/archive/558ddee4d7151af6a37cd40c517243b63ba493ce.tar.gz";
+      url = "https://github.com/philosofonusus/ecolog.nvim/archive/558ddee4d7151af6a37cd40c517243b63ba493ce.tar.gz";
       sha256 = "1lix08fs8q2sx0c9lpgidxxqvzkvr7cp9qh7r4idl87xcqrnj92l";
     };
     meta = with lib; {
@@ -6520,10 +6520,10 @@
   */
   fff-nvim-dmtrKovalenko = buildVimPlugin {
     pname = "fff-nvim-dmtrKovalenko";
-    version = "2026-11-23";
+    version = "2026-12-05";
     src = fetchurl {
-      url = "https://github.com/dmtrKovalenko/fff.nvim/archive/eb584015bb6bb77a3f93e84520a8e47379ab8435.tar.gz";
-      sha256 = "1c2c15gk35y060hgvvnns2p7llvwiii2q01a7k6q9qnq7a9xb2np";
+      url = "https://github.com/dmtrKovalenko/fff.nvim/archive/00999514be020a3b5236131849c85206681cbf72.tar.gz";
+      sha256 = "1bzcbjb1vxipqadvc1fp52n62qy9i9kbw6197xrkp7axqrkzafzl";
     };
     meta = with lib; {
       description = "The fastest and the most accurate file search SDK for AI agents, Neovim, Rust, C,  Python, Bun and NodeJS";
@@ -7332,13 +7332,13 @@
   };
 
   /*
-  Generated from: github/bgcicca/gardenal/gardenal
+  Generated from: github/thebigcicca/gardenal/gardenal
   */
-  gardenal-bgcicca = buildVimPlugin {
-    pname = "gardenal-bgcicca";
+  gardenal-thebigcicca = buildVimPlugin {
+    pname = "gardenal-thebigcicca";
     version = "2024-10-31";
     src = fetchurl {
-      url = "https://github.com/bgcicca/gardenal/archive/d8bc3d5aa51b559f745c222f4ab082f468df2c0c.tar.gz";
+      url = "https://github.com/thebigcicca/gardenal/archive/d8bc3d5aa51b559f745c222f4ab082f468df2c0c.tar.gz";
       sha256 = "1hjgbw7rbxvn8wnzn0j3x2k17nnyz530p94brs2wbh1n5k3bpi5w";
     };
     meta = with lib; {
@@ -7349,13 +7349,13 @@
   };
 
   /*
-  Generated from: github/thebigcicca/gardenal/gardenal
+  Generated from: github/bgcicca/gardenal/gardenal
   */
-  gardenal-thebigcicca = buildVimPlugin {
-    pname = "gardenal-thebigcicca";
+  gardenal-bgcicca = buildVimPlugin {
+    pname = "gardenal-bgcicca";
     version = "2024-10-31";
     src = fetchurl {
-      url = "https://github.com/thebigcicca/gardenal/archive/d8bc3d5aa51b559f745c222f4ab082f468df2c0c.tar.gz";
+      url = "https://github.com/bgcicca/gardenal/archive/d8bc3d5aa51b559f745c222f4ab082f468df2c0c.tar.gz";
       sha256 = "1hjgbw7rbxvn8wnzn0j3x2k17nnyz530p94brs2wbh1n5k3bpi5w";
     };
     meta = with lib; {
@@ -7485,23 +7485,6 @@
   };
 
   /*
-  Generated from: github/Hdoc1509/gh-actions.nvim/gh-actions-nvim
-  */
-  gh-actions-nvim-Hdoc1509 = buildVimPlugin {
-    pname = "gh-actions-nvim-Hdoc1509";
-    version = "2025-12-16";
-    src = fetchurl {
-      url = "https://github.com/Hdoc1509/gh-actions.nvim/archive/77926d232db697644f87aa7ab21680f0f2fe1a8d.tar.gz";
-      sha256 = "00hqswp2g5s3vn6j17y021z05rjslx6zzc2i1m0qqpyz4hylwbka";
-    };
-    meta = with lib; {
-      description = "Plugin that improves support for Github Actions files in Neovim.";
-      homepage = "https://github.com/Hdoc1509/gh-actions.nvim";
-      license = with licenses; [];
-    };
-  };
-
-  /*
   Generated from: github/topaxi/gh-actions.nvim/gh-actions-nvim
   */
   gh-actions-nvim-topaxi = buildVimPlugin {
@@ -7514,6 +7497,23 @@
     meta = with lib; {
       description = "See status of ci/cd pipeline runs directly in neovim. Currently supports GitHub Actions and GitLab CI.";
       homepage = "https://github.com/topaxi/pipeline.nvim";
+      license = with licenses; [];
+    };
+  };
+
+  /*
+  Generated from: github/Hdoc1509/gh-actions.nvim/gh-actions-nvim
+  */
+  gh-actions-nvim-Hdoc1509 = buildVimPlugin {
+    pname = "gh-actions-nvim-Hdoc1509";
+    version = "2025-12-16";
+    src = fetchurl {
+      url = "https://github.com/Hdoc1509/gh-actions.nvim/archive/77926d232db697644f87aa7ab21680f0f2fe1a8d.tar.gz";
+      sha256 = "00hqswp2g5s3vn6j17y021z05rjslx6zzc2i1m0qqpyz4hylwbka";
+    };
+    meta = with lib; {
+      description = "Plugin that improves support for Github Actions files in Neovim.";
+      homepage = "https://github.com/Hdoc1509/gh-actions.nvim";
       license = with licenses; [];
     };
   };
@@ -7880,10 +7880,10 @@
   */
   gitsigns-nvim-lewis6991 = buildVimPlugin {
     pname = "gitsigns-nvim-lewis6991";
-    version = "2026-12-02";
+    version = "2026-12-04";
     src = fetchurl {
-      url = "https://github.com/lewis6991/gitsigns.nvim/archive/68ba77c0a12f4b9527fa74fb6be9a34358a88bf3.tar.gz";
-      sha256 = "10j231gy7fipvqikmj37a2j8wmvhrbgy49wx8r7k2zdm49jb410b";
+      url = "https://github.com/lewis6991/gitsigns.nvim/archive/3a807e2df9b8cf65997d49d41842d6229b484eed.tar.gz";
+      sha256 = "08a7ms93disq4mjsk2x0smk80bc9qdv5qrl2hpxk8mj9ddzw411g";
     };
     meta = with lib; {
       description = "Git integration for buffers";
@@ -8084,10 +8084,10 @@
   */
   goose-nvim-azorng = buildVimPlugin {
     pname = "goose-nvim-azorng";
-    version = "2026-08-22";
+    version = "2026-12-05";
     src = fetchurl {
-      url = "https://github.com/azorng/goose.nvim/archive/a64003bd1442a716cf19357901763ecbb1f22c32.tar.gz";
-      sha256 = "0z32lyrpxh7w0wl7japvbm1inxliq2vq57kdxzjkv8rsrpqhfx8s";
+      url = "https://github.com/azorng/goose.nvim/archive/db0643370a4aab8fbb14698e7cd02d039765a816.tar.gz";
+      sha256 = "1zwc7wx8izhndscygh8hxsrmi35avxyk1lkkg6prmw99gkk9k50p";
     };
     meta = with lib; {
       description = "seamless neovim integration with goose - work with a powerful AI agent without leaving your editor";
@@ -8713,10 +8713,10 @@
   */
   headers-nvim-LucasTavaresA = buildVimPlugin {
     pname = "headers-nvim-LucasTavaresA";
-    version = "2026-08-23";
+    version = "2026-12-06";
     src = fetchurl {
-      url = "https://github.com/LucasTavaresA/headers.nvim/archive/8a7e84222264b41dc1812339fe20f89315aad60b.tar.gz";
-      sha256 = "069mij1847spf6a7272rc1cv7dnw93qcgv35x08h0imqrbpkxb12";
+      url = "https://github.com/LucasTavaresA/headers.nvim/archive/1bf39d3de4472bc875ffbb8a0b037c6c2ed2a902.tar.gz";
+      sha256 = "12s6xrly3vz9pxj1ky1kyz3npzgfbvimasq30sh5d8kjsiccaa19";
     };
     meta = with lib; {
       description = "Zero-config header/footer warnings.";
@@ -9903,10 +9903,10 @@
   */
   jiejie-nvim-jceb = buildVimPlugin {
     pname = "jiejie-nvim-jceb";
-    version = "2026-12-02";
+    version = "2026-12-04";
     src = fetchurl {
-      url = "https://github.com/jceb/jiejie.nvim/archive/8786d2240bfea88efeee62a7ecf6b23ac9856d99.tar.gz";
-      sha256 = "11j7lcijjfjxc08i70kmzg84sgkj57zdqwd59j0smldrz8pn0h0q";
+      url = "https://github.com/jceb/jiejie.nvim/archive/4c69cb8c913d0188a680f1b62f749c0b3b33e0dc.tar.gz";
+      sha256 = "1lwlyds1fl63qxac887447aa2njvak9wwhq5q1hmpyrdnbscls7w";
     };
     meta = with lib; {
       description = "Neovim frontend for Jujutsu in the style of vim-fugitive";
@@ -10086,13 +10086,13 @@
   };
 
   /*
-  Generated from: github/al1-ce/just.nvim/just-nvim
+  Generated from: github/nxuv/just.nvim/just-nvim
   */
-  just-nvim-al1-ce = buildVimPlugin {
-    pname = "just-nvim-al1-ce";
+  just-nvim-nxuv = buildVimPlugin {
+    pname = "just-nvim-nxuv";
     version = "2026-02-14";
     src = fetchurl {
-      url = "https://github.com/al1-ce/just.nvim/archive/587cc281734c85c8765e475fb12b328d335b442b.tar.gz";
+      url = "https://github.com/nxuv/just.nvim/archive/587cc281734c85c8765e475fb12b328d335b442b.tar.gz";
       sha256 = "0qxwlf15n1pm22xyfa5jdfh6cmh8v8py5idjgv3mq37pymn2dlp6";
     };
     meta = with lib; {
@@ -10103,13 +10103,13 @@
   };
 
   /*
-  Generated from: github/nxuv/just.nvim/just-nvim
+  Generated from: github/al1-ce/just.nvim/just-nvim
   */
-  just-nvim-nxuv = buildVimPlugin {
-    pname = "just-nvim-nxuv";
+  just-nvim-al1-ce = buildVimPlugin {
+    pname = "just-nvim-al1-ce";
     version = "2026-02-14";
     src = fetchurl {
-      url = "https://github.com/nxuv/just.nvim/archive/587cc281734c85c8765e475fb12b328d335b442b.tar.gz";
+      url = "https://github.com/al1-ce/just.nvim/archive/587cc281734c85c8765e475fb12b328d335b442b.tar.gz";
       sha256 = "0qxwlf15n1pm22xyfa5jdfh6cmh8v8py5idjgv3mq37pymn2dlp6";
     };
     meta = with lib; {
@@ -10579,13 +10579,13 @@
   };
 
   /*
-  Generated from: github/LazyDeveloperHelper/LazyDeveloperHelper/LazyDeveloperHelper
+  Generated from: github/Silletr/LazyDeveloperHelper/LazyDeveloperHelper
   */
-  LazyDeveloperHelper-LazyDeveloperHelper = buildVimPlugin {
-    pname = "LazyDeveloperHelper-LazyDeveloperHelper";
+  LazyDeveloperHelper-Silletr = buildVimPlugin {
+    pname = "LazyDeveloperHelper-Silletr";
     version = "2026-07-05";
     src = fetchurl {
-      url = "https://github.com/LazyDeveloperHelper/LazyDeveloperHelper/archive/dc7a9b137eee8b14c337103e1df13a3ed5e828e2.tar.gz";
+      url = "https://github.com/Silletr/LazyDeveloperHelper/archive/dc7a9b137eee8b14c337103e1df13a3ed5e828e2.tar.gz";
       sha256 = "0pc2v9db6wnw5zwhpkm47mphlmz7m5528qgn3bzmszxvgifrpqhw";
     };
     meta = with lib; {
@@ -10596,13 +10596,13 @@
   };
 
   /*
-  Generated from: github/Silletr/LazyDeveloperHelper/LazyDeveloperHelper
+  Generated from: github/LazyDeveloperHelper/LazyDeveloperHelper/LazyDeveloperHelper
   */
-  LazyDeveloperHelper-Silletr = buildVimPlugin {
-    pname = "LazyDeveloperHelper-Silletr";
+  LazyDeveloperHelper-LazyDeveloperHelper = buildVimPlugin {
+    pname = "LazyDeveloperHelper-LazyDeveloperHelper";
     version = "2026-07-05";
     src = fetchurl {
-      url = "https://github.com/Silletr/LazyDeveloperHelper/archive/dc7a9b137eee8b14c337103e1df13a3ed5e828e2.tar.gz";
+      url = "https://github.com/LazyDeveloperHelper/LazyDeveloperHelper/archive/dc7a9b137eee8b14c337103e1df13a3ed5e828e2.tar.gz";
       sha256 = "0pc2v9db6wnw5zwhpkm47mphlmz7m5528qgn3bzmszxvgifrpqhw";
     };
     meta = with lib; {
@@ -11429,14 +11429,14 @@
   };
 
   /*
-  Generated from: github/lumen-oss/luarocks-tag-release/luarocks-tag-release
+  Generated from: github/nvim-neorocks/luarocks-tag-release/luarocks-tag-release
   */
-  luarocks-tag-release-lumen-oss = buildVimPlugin {
-    pname = "luarocks-tag-release-lumen-oss";
-    version = "2026-12-03";
+  luarocks-tag-release-nvim-neorocks = buildVimPlugin {
+    pname = "luarocks-tag-release-nvim-neorocks";
+    version = "2026-12-05";
     src = fetchurl {
-      url = "https://github.com/lumen-oss/luarocks-tag-release/archive/06a64eda8b89dc6ce70a725ab79e3aecf3cd98b5.tar.gz";
-      sha256 = "01rb11x35siiq4isbc7jd5ql9fcdpqjx6xnnqz95vn9mw1dirc15";
+      url = "https://github.com/nvim-neorocks/luarocks-tag-release/archive/bba32366d3c8a23dde4941d057707b220b605a51.tar.gz";
+      sha256 = "0qbvzzy1xi0f83avf1db0z262x2n2ylj0wmqx97a6k702j4hxp2l";
     };
     meta = with lib; {
       description = "GitHub workflow for automatically generating Luarocks releases from tags and running busted tests";
@@ -11446,14 +11446,14 @@
   };
 
   /*
-  Generated from: github/nvim-neorocks/luarocks-tag-release/luarocks-tag-release
+  Generated from: github/lumen-oss/luarocks-tag-release/luarocks-tag-release
   */
-  luarocks-tag-release-nvim-neorocks = buildVimPlugin {
-    pname = "luarocks-tag-release-nvim-neorocks";
-    version = "2026-12-03";
+  luarocks-tag-release-lumen-oss = buildVimPlugin {
+    pname = "luarocks-tag-release-lumen-oss";
+    version = "2026-12-05";
     src = fetchurl {
-      url = "https://github.com/nvim-neorocks/luarocks-tag-release/archive/06a64eda8b89dc6ce70a725ab79e3aecf3cd98b5.tar.gz";
-      sha256 = "01rb11x35siiq4isbc7jd5ql9fcdpqjx6xnnqz95vn9mw1dirc15";
+      url = "https://github.com/lumen-oss/luarocks-tag-release/archive/bba32366d3c8a23dde4941d057707b220b605a51.tar.gz";
+      sha256 = "0qbvzzy1xi0f83avf1db0z262x2n2ylj0wmqx97a6k702j4hxp2l";
     };
     meta = with lib; {
       description = "GitHub workflow for automatically generating Luarocks releases from tags and running busted tests";
@@ -11603,10 +11603,10 @@
   */
   lz-n-lumen-oss = buildVimPlugin {
     pname = "lz-n-lumen-oss";
-    version = "2026-11-29";
+    version = "2026-12-06";
     src = fetchurl {
-      url = "https://github.com/lumen-oss/lz.n/archive/f828dbbf9c25f093bbee2f846cade8e0b8b224d9.tar.gz";
-      sha256 = "0xw2wvz3a8sr7mnl3jzmv45l1qmx423m60rpcv3a8wwamp0v3lf7";
+      url = "https://github.com/lumen-oss/lz.n/archive/6b91a64fa5ea67a2f13b5123a0b8871b8ea7f284.tar.gz";
+      sha256 = "1war6060mafrgar9jk4mimv0b44rmjkir2xl020pk86qvv1nb1fp";
     };
     meta = with lib; {
       description = "🦥 A dead simple lazy-loading Lua library for Neovim plugins.";
@@ -12177,14 +12177,14 @@
   };
 
   /*
-  Generated from: github/ymic9963/mdnotes.nvim/mdnotes-nvim
+  Generated from: github/ymich9963/mdnotes.nvim/mdnotes-nvim
   */
-  mdnotes-nvim-ymic9963 = buildVimPlugin {
-    pname = "mdnotes-nvim-ymic9963";
-    version = "2026-12-03";
+  mdnotes-nvim-ymich9963 = buildVimPlugin {
+    pname = "mdnotes-nvim-ymich9963";
+    version = "2026-12-05";
     src = fetchurl {
-      url = "https://github.com/ymic9963/mdnotes.nvim/archive/a12464bbd53f68cd70d4d9600523f76014f78e96.tar.gz";
-      sha256 = "0vvyysnhvwycp8r2jqy1asy10k66v5w5lka3n4jxmhczl0wvsk0q";
+      url = "https://github.com/ymich9963/mdnotes.nvim/archive/57304439a04741f1c4cbbf823aef4e6270c84d23.tar.gz";
+      sha256 = "1h2d54bjqczml8h68xncyv1hgxca0990pk4nbwqhckpk7dbh1f70";
     };
     meta = with lib; {
       description = "Simple, improved, and extensible Markdown note taking.";
@@ -12194,14 +12194,14 @@
   };
 
   /*
-  Generated from: github/ymich9963/mdnotes.nvim/mdnotes-nvim
+  Generated from: github/ymic9963/mdnotes.nvim/mdnotes-nvim
   */
-  mdnotes-nvim-ymich9963 = buildVimPlugin {
-    pname = "mdnotes-nvim-ymich9963";
-    version = "2026-12-03";
+  mdnotes-nvim-ymic9963 = buildVimPlugin {
+    pname = "mdnotes-nvim-ymic9963";
+    version = "2026-12-05";
     src = fetchurl {
-      url = "https://github.com/ymich9963/mdnotes.nvim/archive/a12464bbd53f68cd70d4d9600523f76014f78e96.tar.gz";
-      sha256 = "0vvyysnhvwycp8r2jqy1asy10k66v5w5lka3n4jxmhczl0wvsk0q";
+      url = "https://github.com/ymic9963/mdnotes.nvim/archive/57304439a04741f1c4cbbf823aef4e6270c84d23.tar.gz";
+      sha256 = "1h2d54bjqczml8h68xncyv1hgxca0990pk4nbwqhckpk7dbh1f70";
     };
     meta = with lib; {
       description = "Simple, improved, and extensible Markdown note taking.";
@@ -12398,14 +12398,14 @@
   };
 
   /*
-  Generated from: github/echasnovski/mini.nvim/mini-nvim
+  Generated from: github/nvim-mini/mini.nvim/mini-nvim
   */
-  mini-nvim-echasnovski = buildVimPlugin {
-    pname = "mini-nvim-echasnovski";
-    version = "2026-12-01";
+  mini-nvim-nvim-mini = buildVimPlugin {
+    pname = "mini-nvim-nvim-mini";
+    version = "2026-12-06";
     src = fetchurl {
-      url = "https://github.com/echasnovski/mini.nvim/archive/e20f228837f8c18e5df54305f801d85f18142b73.tar.gz";
-      sha256 = "1qkb6i6iba4110rlfkzym87fr2dwnj32aa1n52g9w9pn53rdkc41";
+      url = "https://github.com/nvim-mini/mini.nvim/archive/98b42cdb64ca6ab36ec4f5a623f983a9fd579a96.tar.gz";
+      sha256 = "1mi971v4rzb14i3frkakc7i6wf58i9vpi9bw0j45qykmyk47fi04";
     };
     meta = with lib; {
       description = "Library of 45+ independent Lua modules improving Neovim experience with minimal effort";
@@ -12415,14 +12415,14 @@
   };
 
   /*
-  Generated from: github/nvim-mini/mini.nvim/mini-nvim
+  Generated from: github/echasnovski/mini.nvim/mini-nvim
   */
-  mini-nvim-nvim-mini = buildVimPlugin {
-    pname = "mini-nvim-nvim-mini";
-    version = "2026-12-01";
+  mini-nvim-echasnovski = buildVimPlugin {
+    pname = "mini-nvim-echasnovski";
+    version = "2026-12-06";
     src = fetchurl {
-      url = "https://github.com/nvim-mini/mini.nvim/archive/e20f228837f8c18e5df54305f801d85f18142b73.tar.gz";
-      sha256 = "1qkb6i6iba4110rlfkzym87fr2dwnj32aa1n52g9w9pn53rdkc41";
+      url = "https://github.com/echasnovski/mini.nvim/archive/98b42cdb64ca6ab36ec4f5a623f983a9fd579a96.tar.gz";
+      sha256 = "1mi971v4rzb14i3frkakc7i6wf58i9vpi9bw0j45qykmyk47fi04";
     };
     meta = with lib; {
       description = "Library of 45+ independent Lua modules improving Neovim experience with minimal effort";
@@ -13218,10 +13218,10 @@
   */
   neoconf-nvim-folke = buildVimPlugin {
     pname = "neoconf-nvim-folke";
-    version = "2026-12-02";
+    version = "2026-12-06";
     src = fetchurl {
-      url = "https://github.com/folke/neoconf.nvim/archive/28ead59346c8d832d17e5eba2ef164a9e2232ec9.tar.gz";
-      sha256 = "1d6h4w9w7i6v97dp5imi0xnfrmhh85i0wq5sgjccfkngbpsywjij";
+      url = "https://github.com/folke/neoconf.nvim/archive/83566f074ffd741720c7853939f69dc37bf65a84.tar.gz";
+      sha256 = "00i61vpyz1d4bxnmr0ffm28ihrxpxcdmmd8kd2sfh6bn7j9n6rbj";
     };
     meta = with lib; {
       description = "💼 Neovim plugin to manage global and project-local settings";
@@ -13388,10 +13388,10 @@
   */
   neogit-NeogitOrg = buildVimPlugin {
     pname = "neogit-NeogitOrg";
-    version = "2026-12-02";
+    version = "2026-12-05";
     src = fetchurl {
-      url = "https://github.com/NeogitOrg/neogit/archive/3e5ed653d095f2c822cf44a6c471229cfa865c91.tar.gz";
-      sha256 = "1qvx8fjk4calb8grkl1ay9ydwhiv87wl6bl2rcargj9dzn085kaj";
+      url = "https://github.com/NeogitOrg/neogit/archive/08e2f8f47de81ec9936633008ae6bbd9327a5fc5.tar.gz";
+      sha256 = "0rxn7cwv7bw74qx68s381p21bg5y0mc5gkx4vhgz04kayq63f58p";
     };
     meta = with lib; {
       description = "An interactive and powerful Git interface for Neovim, inspired by Magit";
@@ -14710,23 +14710,6 @@
   };
 
   /*
-  Generated from: github/asgerviggo/nvim-blame-line/nvim-blame-line
-  */
-  nvim-blame-line-asgerviggo = buildVimPlugin {
-    pname = "nvim-blame-line-asgerviggo";
-    version = "2026-03-18";
-    src = fetchurl {
-      url = "https://github.com/asgerviggo/nvim-blame-line/archive/3557accc98e57a2b2139cc597d9611dd47e00eb1.tar.gz";
-      sha256 = "0z7yxzrysj9n6pw4l6cj05f7hwjklyd4lg2aq1wskmih6rc5i95r";
-    };
-    meta = with lib; {
-      description = "A small plugin that uses neovims virtual text to print git blame info at the end of the current line.";
-      homepage = "https://github.com/asgerviggo/nvim-blame-line";
-      license = with licenses; [mit];
-    };
-  };
-
-  /*
   Generated from: github/tveskag/nvim-blame-line/nvim-blame-line
   */
   nvim-blame-line-tveskag = buildVimPlugin {
@@ -14744,14 +14727,31 @@
   };
 
   /*
+  Generated from: github/asgerviggo/nvim-blame-line/nvim-blame-line
+  */
+  nvim-blame-line-asgerviggo = buildVimPlugin {
+    pname = "nvim-blame-line-asgerviggo";
+    version = "2026-03-18";
+    src = fetchurl {
+      url = "https://github.com/asgerviggo/nvim-blame-line/archive/3557accc98e57a2b2139cc597d9611dd47e00eb1.tar.gz";
+      sha256 = "0z7yxzrysj9n6pw4l6cj05f7hwjklyd4lg2aq1wskmih6rc5i95r";
+    };
+    meta = with lib; {
+      description = "A small plugin that uses neovims virtual text to print git blame info at the end of the current line.";
+      homepage = "https://github.com/asgerviggo/nvim-blame-line";
+      license = with licenses; [mit];
+    };
+  };
+
+  /*
   Generated from: github/kevinhwang91/nvim-bqf/nvim-bqf
   */
   nvim-bqf-kevinhwang91 = buildVimPlugin {
     pname = "nvim-bqf-kevinhwang91";
-    version = "2026-04-02";
+    version = "2026-12-06";
     src = fetchurl {
-      url = "https://github.com/kevinhwang91/nvim-bqf/archive/c282a62bec6c0621a1ef5132aa3f4c9fc4dcc2c7.tar.gz";
-      sha256 = "0mmy8pyvcq7jmnhvzajsr5yrdyzwb713ykn0pm8h233byy629cwq";
+      url = "https://github.com/kevinhwang91/nvim-bqf/archive/7e04e5abf4312b767afb876522ab85622beaa0f8.tar.gz";
+      sha256 = "0h7n6nkrwpggmhjcmjnz58lpn6s6vx5nmwv5fcx61djz1w3isdwz";
     };
     meta = with lib; {
       description = "Better quickfix window in Neovim, polish old quickfix window.";
@@ -16380,10 +16380,10 @@
   */
   nvim-metals-scalameta = buildVimPlugin {
     pname = "nvim-metals-scalameta";
-    version = "2026-07-02";
+    version = "2026-12-05";
     src = fetchurl {
-      url = "https://github.com/scalameta/nvim-metals/archive/a4b20656bf1014404dd63bf9fd5f22fcc50fee52.tar.gz";
-      sha256 = "0pyg9n4qk11h979ylz14s0239y5l6zb1p056ppdp3nbwhqvdcvx1";
+      url = "https://github.com/scalameta/nvim-metals/archive/6b63c1c43613bcd5434cc01b0425fe0b5c02ba7f.tar.gz";
+      sha256 = "0afqs1gxhv1zvxc2hjyz20cj044qr9d6vh2kzczjkr8s61j18acf";
     };
     meta = with lib; {
       description = "A Metals plugin for Neovim";
@@ -17349,10 +17349,10 @@
   */
   nvim-treesitter-nvim-treesitter = buildVimPlugin {
     pname = "nvim-treesitter-nvim-treesitter";
-    version = "2026-11-30";
+    version = "2026-12-05";
     src = fetchurl {
-      url = "https://github.com/nvim-treesitter/nvim-treesitter/archive/d3b72927d068ca6d30a7e2abf2eea660a14414a9.tar.gz";
-      sha256 = "0a92z9md4na8yc9hmvkm90n9am7ciqr9v8zl2ifrbn4lihx8bgg4";
+      url = "https://github.com/nvim-treesitter/nvim-treesitter/archive/5cd21b87616e532f40c0dea11ec35b42e3301d17.tar.gz";
+      sha256 = "0lpz326f2hbc48jcvblg0aipfp13r58kbidbry1s4sz4jf81krsr";
     };
     meta = with lib; {
       description = "Nvim Treesitter configurations and abstraction layer";
@@ -17855,13 +17855,13 @@
   };
 
   /*
-  Generated from: github/mikovskii/obscure.nvim/obscure-nvim
+  Generated from: github/killitar/obscure.nvim/obscure-nvim
   */
-  obscure-nvim-mikovskii = buildVimPlugin {
-    pname = "obscure-nvim-mikovskii";
+  obscure-nvim-killitar = buildVimPlugin {
+    pname = "obscure-nvim-killitar";
     version = "2026-01-27";
     src = fetchurl {
-      url = "https://github.com/mikovskii/obscure.nvim/archive/6c2ee734099de2f95a79a1577cd231f7fe2d38a6.tar.gz";
+      url = "https://github.com/killitar/obscure.nvim/archive/6c2ee734099de2f95a79a1577cd231f7fe2d38a6.tar.gz";
       sha256 = "0n1zm2486xrdmx46ig1f2q7ij2dry5rw8r4p97r3ayirg0zibnbr";
     };
     meta = with lib; {
@@ -17872,13 +17872,13 @@
   };
 
   /*
-  Generated from: github/killitar/obscure.nvim/obscure-nvim
+  Generated from: github/mikovskii/obscure.nvim/obscure-nvim
   */
-  obscure-nvim-killitar = buildVimPlugin {
-    pname = "obscure-nvim-killitar";
+  obscure-nvim-mikovskii = buildVimPlugin {
+    pname = "obscure-nvim-mikovskii";
     version = "2026-01-27";
     src = fetchurl {
-      url = "https://github.com/killitar/obscure.nvim/archive/6c2ee734099de2f95a79a1577cd231f7fe2d38a6.tar.gz";
+      url = "https://github.com/mikovskii/obscure.nvim/archive/6c2ee734099de2f95a79a1577cd231f7fe2d38a6.tar.gz";
       sha256 = "0n1zm2486xrdmx46ig1f2q7ij2dry5rw8r4p97r3ayirg0zibnbr";
     };
     meta = with lib; {
@@ -17910,10 +17910,10 @@
   */
   obsidian-nvim-obsidian-nvim = buildVimPlugin {
     pname = "obsidian-nvim-obsidian-nvim";
-    version = "2026-12-02";
+    version = "2026-12-04";
     src = fetchurl {
-      url = "https://github.com/obsidian-nvim/obsidian.nvim/archive/fb17cbbb94ffd86820206cdfb8326988d8ba74c6.tar.gz";
-      sha256 = "109kpj0zn2jrjjay6k7bcx0ywxs1fsci579hqqddbha7arq8dqan";
+      url = "https://github.com/obsidian-nvim/obsidian.nvim/archive/b19c440f58457bacf7448d7f267d474208bd9685.tar.gz";
+      sha256 = "0rf1sdh6zk8j7snmlx15v5gfyb7k822270wgy5rflr755v3rx8p2";
     };
     meta = with lib; {
       description = "Obsidian 🤝 Neovim (actively maintained version)";
@@ -17995,10 +17995,10 @@
   */
   ofirkai-nvim-ofirgall = buildVimPlugin {
     pname = "ofirkai-nvim-ofirgall";
-    version = "2026-10-19";
+    version = "2026-12-06";
     src = fetchurl {
-      url = "https://github.com/ofirgall/ofirkai.nvim/archive/89280dc7a37048f55ea8e93e0fd07b421b79dfe2.tar.gz";
-      sha256 = "0nvpwi33vyibvf96smbyp6r5j1si5fw08sh92iayxxzdrr6kx3nj";
+      url = "https://github.com/ofirgall/ofirkai.nvim/archive/10ed9f054437525ce10425545cb3e4f51a47c309.tar.gz";
+      sha256 = "0x5jri34q4haw5d27bnskjyy6h00bi7j4swbjhkm6pk7v26afbsc";
     };
     meta = with lib; {
       description = "Color scheme for neovim, based on SublimeText 4 monokai";
@@ -18148,13 +18148,13 @@
   */
   onedark-nvim-navarasu = buildVimPlugin {
     pname = "onedark-nvim-navarasu";
-    version = "2026-12-03";
+    version = "2026-12-04";
     src = fetchurl {
-      url = "https://github.com/navarasu/onedark.nvim/archive/122b7e17d4ea285c1163563855beb769cd430e12.tar.gz";
-      sha256 = "07ryr672pjda1xkfwa4zyg8prhvl04fi61ml1i5cmifb5w5dv0ry";
+      url = "https://github.com/navarasu/onedark.nvim/archive/bc9c9bdc12702dc85e12b8d1475d0099488ef470.tar.gz";
+      sha256 = "1rrgj4b2hpj111dy8k2km9zwylcqv4m1dvbbi1bf4ipzq8axwxz7";
     };
     meta = with lib; {
-      description = "One Dark & Light themes for Neovim, with matching VS Code, Ghostty, kitty, Alacritty, WezTerm, iTerm2, Windows Terminal and tmux themes. 6 styles, each with a light version.";
+      description = "One Dark & Light themes for Neovim, VS Code, Sublime Text and terminals. One Dark Classic: 6 styles, each with a light version (Ghostty, kitty, Alacritty, WezTerm, iTerm2, Windows Terminal).";
       homepage = "https://github.com/navarasu/onedark.nvim";
       license = with licenses; [mit];
     };
@@ -18573,10 +18573,10 @@
   */
   panvimdoc-kdheepak = buildVimPlugin {
     pname = "panvimdoc-kdheepak";
-    version = "2026-12-02";
+    version = "2026-12-06";
     src = fetchurl {
-      url = "https://github.com/kdheepak/panvimdoc/archive/017d3ac2000127fa1d2c61413e0107287624c6bd.tar.gz";
-      sha256 = "0k22v28fzp2kvckfzlpsfvvk6x22rs46v420j2lq8hw4cm31i5nk";
+      url = "https://github.com/kdheepak/panvimdoc/archive/a2453e088e3fa32ef6e02b965ac4ece5de00683d.tar.gz";
+      sha256 = "0qf7df4a85al2dz2swjvyfk6scfjqf44mwh60c3baj7ld9qxl339";
     };
     meta = with lib; {
       description = "Write documentation in pandoc markdown. Generate documentation in vimdoc.";
@@ -18930,10 +18930,10 @@
   */
   picker-nvim-wsdjeg = buildVimPlugin {
     pname = "picker-nvim-wsdjeg";
-    version = "2026-11-14";
+    version = "2026-12-06";
     src = fetchurl {
-      url = "https://github.com/wsdjeg/picker.nvim/archive/22b917daefc5363a071c4a75c2e7d72374d0a86e.tar.gz";
-      sha256 = "1jfkbqgnvwkr2mb96989q9sjp2ff8d7540vqvvwhpzc2b3w3l05b";
+      url = "https://github.com/wsdjeg/picker.nvim/archive/0ecb5930183ce04f3ecc16bab3ae698a4e333809.tar.gz";
+      sha256 = "08ldj36d9d3ifrg0cbl1rnzdxqd84bh66pxrg0rh968jkg9jqg8d";
     };
     meta = with lib; {
       description = "highly customizable and extensible Neovim fuzzy finder";
@@ -19270,10 +19270,10 @@
   */
   precognition-nvim-tris203 = buildVimPlugin {
     pname = "precognition-nvim-tris203";
-    version = "2026-10-15";
+    version = "2026-12-06";
     src = fetchurl {
-      url = "https://github.com/tris203/precognition.nvim/archive/af99323ea0942aac39b65dca2bac7bb1174c010f.tar.gz";
-      sha256 = "06zfvzx296fpm34df6b18aaakzqw8cwzpknljh3nc537bbczrgfs";
+      url = "https://github.com/tris203/precognition.nvim/archive/1b9d115f493ead89612669f4c51e74992205c2e3.tar.gz";
+      sha256 = "10ly6fm82mgki6qidhjrmz6mk6lcxh72dg22kza8j9hfbpkyhyrl";
     };
     meta = with lib; {
       description = "💭👀precognition.nvim - Precognition uses virtual text and gutter signs to show available motions.";
@@ -19831,10 +19831,10 @@
   */
   react-compiler-badge-nvim-ycycwx = buildVimPlugin {
     pname = "react-compiler-badge-nvim-ycycwx";
-    version = "2026-11-14";
+    version = "2026-12-06";
     src = fetchurl {
-      url = "https://github.com/ycycwx/react-compiler-badge.nvim/archive/459ef767f2ae857238175f1394baba7b7b6cadbd.tar.gz";
-      sha256 = "0vxxbhh0kj80p2a66bz3hcw73zd8jnmz2c1jdgw4hqmh4hl4gv17";
+      url = "https://github.com/ycycwx/react-compiler-badge.nvim/archive/6f0f731f33c2c87ccc7259c31b9605adf4278f21.tar.gz";
+      sha256 = "0shdvpx75fyrji2jd40zmgmyfjqwd4svyl01ri47d8mp6ai3p66s";
     };
     meta = with lib; {
       description = "A Neovim plugin that highlights React components optimized by the React Compiler";
@@ -20341,10 +20341,10 @@
   */
   rocks-nvim-lumen-oss = buildVimPlugin {
     pname = "rocks-nvim-lumen-oss";
-    version = "2026-10-15";
+    version = "2026-12-04";
     src = fetchurl {
-      url = "https://github.com/lumen-oss/rocks.nvim/archive/8a2fbfd4fb9afce100b06da07203e1cd48313eb4.tar.gz";
-      sha256 = "1x625w8nncq9wlx0ksgl9nrhgym3gnrld5iynrf2f20qrcnkya7f";
+      url = "https://github.com/lumen-oss/rocks.nvim/archive/729a1555a7540e94cc9b1aa35668188c41e4636e.tar.gz";
+      sha256 = "0vfimqijninbx13p7mr85wahsgw6nrl1iklbsy5mzmfr9qq8w5g5";
     };
     meta = with lib; {
       description = "🌒 Neovim plugin management inspired by Cargo, powered by luarocks";
@@ -20358,10 +20358,10 @@
   */
   rocks-nvim-nvim-neorocks = buildVimPlugin {
     pname = "rocks-nvim-nvim-neorocks";
-    version = "2026-10-15";
+    version = "2026-12-04";
     src = fetchurl {
-      url = "https://github.com/nvim-neorocks/rocks.nvim/archive/8a2fbfd4fb9afce100b06da07203e1cd48313eb4.tar.gz";
-      sha256 = "1x625w8nncq9wlx0ksgl9nrhgym3gnrld5iynrf2f20qrcnkya7f";
+      url = "https://github.com/nvim-neorocks/rocks.nvim/archive/729a1555a7540e94cc9b1aa35668188c41e4636e.tar.gz";
+      sha256 = "0vfimqijninbx13p7mr85wahsgw6nrl1iklbsy5mzmfr9qq8w5g5";
     };
     meta = with lib; {
       description = "🌒 Neovim plugin management inspired by Cargo, powered by luarocks";
@@ -20473,23 +20473,6 @@
   };
 
   /*
-  Generated from: github/TheLazyCat00/runner-nvim/runner-nvim
-  */
-  runner-nvim-TheLazyCat00 = buildVimPlugin {
-    pname = "runner-nvim-TheLazyCat00";
-    version = "2026-02-11";
-    src = fetchurl {
-      url = "https://github.com/TheLazyCat00/runner-nvim/archive/fff7bc209c0c1effa17c326eed3a2a64939ee009.tar.gz";
-      sha256 = "0ghp99v710bjf7pifqdzn1ximjzcdppzlz0g7nkg1ckp2bcillfy";
-    };
-    meta = with lib; {
-      description = "Minimal nvim plugin for running cmds";
-      homepage = "https://github.com/TheLazyCat00/runner-nvim";
-      license = with licenses; [gpl3Only];
-    };
-  };
-
-  /*
   Generated from: github/MarcHamamji/runner.nvim/runner-nvim
   */
   runner-nvim-MarcHamamji = buildVimPlugin {
@@ -20503,6 +20486,23 @@
       description = "A customizable Neovim plugin to run code inside the editor";
       homepage = "https://github.com/MarcHamamji/runner.nvim";
       license = with licenses; [mit];
+    };
+  };
+
+  /*
+  Generated from: github/TheLazyCat00/runner-nvim/runner-nvim
+  */
+  runner-nvim-TheLazyCat00 = buildVimPlugin {
+    pname = "runner-nvim-TheLazyCat00";
+    version = "2026-02-11";
+    src = fetchurl {
+      url = "https://github.com/TheLazyCat00/runner-nvim/archive/fff7bc209c0c1effa17c326eed3a2a64939ee009.tar.gz";
+      sha256 = "0ghp99v710bjf7pifqdzn1ximjzcdppzlz0g7nkg1ckp2bcillfy";
+    };
+    meta = with lib; {
+      description = "Minimal nvim plugin for running cmds";
+      homepage = "https://github.com/TheLazyCat00/runner-nvim";
+      license = with licenses; [gpl3Only];
     };
   };
 
@@ -20613,10 +20613,10 @@
   */
   SchemaStore-nvim-b0o = buildVimPlugin {
     pname = "SchemaStore-nvim-b0o";
-    version = "2026-12-02";
+    version = "2026-12-05";
     src = fetchurl {
-      url = "https://github.com/b0o/SchemaStore.nvim/archive/2f2e148685edd0ad9045b652ae0ce6a94bc94a4a.tar.gz";
-      sha256 = "0y0b2ifxrzn82jqc3inwr4bp8wlacrfyni72554m3p9rrfb1rg19";
+      url = "https://github.com/b0o/SchemaStore.nvim/archive/49f52cae39778aac063ed42de79e0bf19666efef.tar.gz";
+      sha256 = "13l6y0cmpf8czcf2sc1w6028gxcd0i9sn194s687wkpyv8kxxdsv";
     };
     meta = with lib; {
       description = "🛍 JSON schemas for Neovim";
@@ -21412,10 +21412,10 @@
   */
   smart-splits-nvim-mrjones2014 = buildVimPlugin {
     pname = "smart-splits-nvim-mrjones2014";
-    version = "2026-11-27";
+    version = "2026-12-04";
     src = fetchurl {
-      url = "https://github.com/mrjones2014/smart-splits.nvim/archive/65dc5bf60b3154c36689778db7678e8c8f954098.tar.gz";
-      sha256 = "1vx7dplx2rfsald58ryw4zsyzfkn50icxxd09xcjfx4l8z18z7x7";
+      url = "https://github.com/mrjones2014/smart-splits.nvim/archive/c4c8fdbea6307e9a819033241e5ade32a6592ba1.tar.gz";
+      sha256 = "0q3xl37mvvmlx5hak015mj8sdf9qb2ylpgd04g2hljl7k5z8y1md";
     };
     meta = with lib; {
       description = "🧠 Smart, seamless, directional navigation and resizing of Neovim + terminal multiplexer splits. Supports Zellij, Tmux, Wezterm, and Kitty. Think about splits in terms of \"up/down/left/right\".";
@@ -22190,13 +22190,13 @@
   };
 
   /*
-  Generated from: github/indium114/studytools.nvim/studytools-nvim
+  Generated from: github/stikypiston/studytools.nvim/studytools-nvim
   */
-  studytools-nvim-indium114 = buildVimPlugin {
-    pname = "studytools-nvim-indium114";
+  studytools-nvim-stikypiston = buildVimPlugin {
+    pname = "studytools-nvim-stikypiston";
     version = "2026-03-27";
     src = fetchurl {
-      url = "https://github.com/indium114/studytools.nvim/archive/a21a05682a33caaaa0edc8090b9f03ad2f0acf2d.tar.gz";
+      url = "https://github.com/stikypiston/studytools.nvim/archive/a21a05682a33caaaa0edc8090b9f03ad2f0acf2d.tar.gz";
       sha256 = "15apxqxin4cwap11mbgh052m8rgcn0h6za9ww34yrbmy34fibibg";
     };
     meta = with lib; {
@@ -22207,13 +22207,13 @@
   };
 
   /*
-  Generated from: github/stikypiston/studytools.nvim/studytools-nvim
+  Generated from: github/indium114/studytools.nvim/studytools-nvim
   */
-  studytools-nvim-stikypiston = buildVimPlugin {
-    pname = "studytools-nvim-stikypiston";
+  studytools-nvim-indium114 = buildVimPlugin {
+    pname = "studytools-nvim-indium114";
     version = "2026-03-27";
     src = fetchurl {
-      url = "https://github.com/stikypiston/studytools.nvim/archive/a21a05682a33caaaa0edc8090b9f03ad2f0acf2d.tar.gz";
+      url = "https://github.com/indium114/studytools.nvim/archive/a21a05682a33caaaa0edc8090b9f03ad2f0acf2d.tar.gz";
       sha256 = "15apxqxin4cwap11mbgh052m8rgcn0h6za9ww34yrbmy34fibibg";
     };
     meta = with lib; {
@@ -22772,10 +22772,10 @@
   */
   takatime-Rtarun3606k = buildVimPlugin {
     pname = "takatime-Rtarun3606k";
-    version = "2026-12-04";
+    version = "2026-12-06";
     src = fetchurl {
-      url = "https://github.com/Rtarun3606k/takatime/archive/989f1613cafd5721c9a24e3e0826ad1c25080dfe.tar.gz";
-      sha256 = "155rjnwp5637950m5rfiz078y996d3d190gk143w5hyyl9k7lc1w";
+      url = "https://github.com/Rtarun3606k/takatime/archive/7a40644abbe1c3d76af7a50536a100c2e18b78da.tar.gz";
+      sha256 = "0ksw6yssdb4js39cii68qawry6xrjif2lq1fjy0rkmqlhdy60928";
     };
     meta = with lib; {
       description = "TakaTime is a blazingly fast, privacy-first coding activity tracker and the open-source, self-hosted alternative to WakaTime.  Track your development activity across Neovim, VS Code, JetBrains IDEs, and Antigravity while generating rich analytics, beautiful dashboards, and GitHub profile statistics—all powered by your own MongoDB database.";
@@ -23163,10 +23163,10 @@
   */
   telescope-manix-mrcjkb = buildVimPlugin {
     pname = "telescope-manix-mrcjkb";
-    version = "2026-11-29";
+    version = "2026-12-06";
     src = fetchurl {
-      url = "https://github.com/mrcjkb/telescope-manix/archive/ed3ebaafb19285768bc4faa36cc58d2eb5db538a.tar.gz";
-      sha256 = "1gcvhs2inf13i7sf47f3p7mx6rrfqscrj9d8g1s4sn0gcd420li9";
+      url = "https://github.com/mrcjkb/telescope-manix/archive/7a42a0dd2246fdc4077fc28cd0db28c1faf513f6.tar.gz";
+      sha256 = "1avccnwbgb90i3jl0m0w1izx302791x18wim61ixvphb5vq142x5";
     };
     meta = with lib; {
       description = "A telescope.nvim extension for Manix - A fast documentation searcher for Nix";
@@ -24863,10 +24863,10 @@
   */
   url-open-sontungexpt = buildVimPlugin {
     pname = "url-open-sontungexpt";
-    version = "2026-12-03";
+    version = "2026-12-05";
     src = fetchurl {
-      url = "https://github.com/sontungexpt/url-open/archive/83403bc869fdbf379abd549178a708348409de45.tar.gz";
-      sha256 = "1c6lp2i16szdvkx39mrkhxs1xdpbajifgpks6df3l5b9jr1n8vn0";
+      url = "https://github.com/sontungexpt/url-open/archive/109007a03b1a4ff991d01535f5878ad6182af39b.tar.gz";
+      sha256 = "0pkd683dy3bvry8c6jbw9zrwyavzqg38jsizmdsyj584hb11pr90";
     };
     meta = with lib; {
       description = "Minimal plugin allow you to open url under cursor in neovim without netrw with default browser of your system and highlight url";
@@ -25118,10 +25118,10 @@
   */
   videre-nvim-Owen-Dechow = buildVimPlugin {
     pname = "videre-nvim-Owen-Dechow";
-    version = "2026-11-20";
+    version = "2026-12-06";
     src = fetchurl {
-      url = "https://github.com/Owen-Dechow/videre.nvim/archive/014818f736bf97e36bce75f9f9ff3132916ca34c.tar.gz";
-      sha256 = "1kqijv731m1dlc4q3iy3qp1cnlb9fjf6w3gfj0cc1nh19yizshgx";
+      url = "https://github.com/Owen-Dechow/videre.nvim/archive/5be83fc44228c012b600779a4e2aea03bdcf2580.tar.gz";
+      sha256 = "1r86ik3fxicvimfsclh1jv2yv7cdxys12hbwm3r8qpfr319xv3gk";
     };
     meta = with lib; {
       description = "JSON/YAML/TOML explorer using Neovim's terminal interface.";
@@ -25902,8 +25902,8 @@
     pname = "vimtex-lervag";
     version = "2026-12-04";
     src = fetchurl {
-      url = "https://github.com/lervag/vimtex/archive/2448688ea2b1cb734a2cb2e9e2d9e4dfc8df603c.tar.gz";
-      sha256 = "1nq6wjjai9r3rnv453r61lgcmhhm4x9775q72zsklk4mc2a0v72a";
+      url = "https://github.com/lervag/vimtex/archive/42873e106035627818982e739faf124a660d84d8.tar.gz";
+      sha256 = "0gyv4kidpggk23v8s37478ajvgy3kqwk0yjf6gk0w9zxm9s4dwwy";
     };
     meta = with lib; {
       description = "VimTeX: A modern Vim and neovim filetype plugin for LaTeX files.";
@@ -26729,23 +26729,6 @@
   };
 
   /*
-  Generated from: github/someone-stole-my-name/yaml-companion.nvim/yaml-companion-nvim
-  */
-  yaml-companion-nvim-someone-stole-my-name = buildVimPlugin {
-    pname = "yaml-companion-nvim-someone-stole-my-name";
-    version = "2024-07-14";
-    src = fetchurl {
-      url = "https://github.com/someone-stole-my-name/yaml-companion.nvim/archive/131b0d67bd2e0f1a02e0daf2f3460482221ce3c0.tar.gz";
-      sha256 = "12v22crpglildims1z49bfgrldvqqa9ik5hnnz2mn9l5fky5mb2l";
-    };
-    meta = with lib; {
-      description = "Get, set and autodetect YAML schemas in your buffers.";
-      homepage = "https://github.com/someone-stole-my-name/yaml-companion.nvim";
-      license = with licenses; [mit];
-    };
-  };
-
-  /*
   Generated from: github/mosheavni/yaml-companion.nvim/yaml-companion-nvim
   */
   yaml-companion-nvim-mosheavni = buildVimPlugin {
@@ -26758,6 +26741,23 @@
     meta = with lib; {
       description = "Get, set and autodetect YAML schemas in your buffers.";
       homepage = "https://github.com/mosheavni/yaml-companion.nvim";
+      license = with licenses; [mit];
+    };
+  };
+
+  /*
+  Generated from: github/someone-stole-my-name/yaml-companion.nvim/yaml-companion-nvim
+  */
+  yaml-companion-nvim-someone-stole-my-name = buildVimPlugin {
+    pname = "yaml-companion-nvim-someone-stole-my-name";
+    version = "2024-07-14";
+    src = fetchurl {
+      url = "https://github.com/someone-stole-my-name/yaml-companion.nvim/archive/131b0d67bd2e0f1a02e0daf2f3460482221ce3c0.tar.gz";
+      sha256 = "12v22crpglildims1z49bfgrldvqqa9ik5hnnz2mn9l5fky5mb2l";
+    };
+    meta = with lib; {
+      description = "Get, set and autodetect YAML schemas in your buffers.";
+      homepage = "https://github.com/someone-stole-my-name/yaml-companion.nvim";
       license = with licenses; [mit];
     };
   };
@@ -26886,10 +26886,10 @@
   */
   yazi-nvim-mikavilpas = buildVimPlugin {
     pname = "yazi-nvim-mikavilpas";
-    version = "2026-11-30";
+    version = "2026-12-05";
     src = fetchurl {
-      url = "https://github.com/mikavilpas/yazi.nvim/archive/edb8d0563690b931fb9c3dfdee9d15c6b7a607a7.tar.gz";
-      sha256 = "1ccrggb4cvs4k0p9phqz7p4xsz6i5kqci6nbmvzlwsfkckfvha40";
+      url = "https://github.com/mikavilpas/yazi.nvim/archive/806bdbf6f98baf1dde8a4aa42c97a430f8ff63ce.tar.gz";
+      sha256 = "14m89qkpxp1d4fb5690w17c4xww6sp7hc5yaridf44pkgq4awd0n";
     };
     meta = with lib; {
       description = "A Neovim Plugin for the yazi terminal file manager";
